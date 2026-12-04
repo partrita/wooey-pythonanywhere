@@ -1,5 +1,7 @@
 # Wooey for PythonAnywhere
 
+[![Python 3.14+](https://img.shields.io/badge/python-3.14%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/)
+
 > A web UI for Python scripts
 
 [Wooey](https://github.com/wooey/Wooey) is an easy way to turn Python scripts into web applications for routine data analysis, file processing, or anything else.
